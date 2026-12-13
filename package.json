@@ -1,0 +1,24 @@
+{
+	"name": "jenkins-qa-practice",
+	"version": "1.0.0",
+	"description": "Playwright + TypeScript practice: test cases for Jenkins user stories",
+	"main": "index.js",
+	"type": "module",
+	"scripts": {
+		"build": "tsc && tsc-alias",
+		"test": "npx playwright test",
+		"test:ci": "npx playwright test --grep-invert @a11y"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"devDependencies": {
+		"@axe-core/playwright": "^4.14.1",
+		"@faker-js/faker": "^10.4.0",
+		"@playwright/test": "^1.58.2",
+		"@types/node": "^25.3.3",
+		"dotenv": "^16.4.5",
+		"tsc-alias": "^1.8.16",
+		"typescript": "^5.9.3"
+	}
+}
