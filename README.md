@@ -77,8 +77,8 @@ The user stories and the test case templates are based on the training project [
 .
 ├── .github/
 │   └── ISSUE_TEMPLATE/     # templates for test case (TC), error (ER) and refactoring (RF) issues
-├── POM/
-│   └── tests/              # spec files (Playwright testDir)
+├── tests/                  # spec files (Playwright testDir)
+│   └── testData/           # test data used by the specs
 ├── helpers/
 │   └── cleanData.ts        # resets Jenkins before every test
 ├── base.ts                 # custom `test` fixture: cleans data, opens the dashboard
@@ -116,7 +116,7 @@ IDs follow the pattern `XX.YYY.ZZ`: epic, user story, test case. For example, `T
 - One `test` per test case, named exactly like the test case.
 
 ```ts
-import { test, expect } from "../../base";
+import { test, expect } from "../base";
 
 test.describe("US_01.001 | New Item > Create a new item", () => {
 	test("TC_01.001.01 | Verify page load", async ({ page }) => {
